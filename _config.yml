@@ -1,5 +1,7 @@
 # visit https://github.com/mojombo/jekyll/wiki/Configuration for more settings
 
+url:         https://xmoto.io
+baseurl:     /blog # (xmoto.io is the game: github.com/MichaelHoste/xmoto.io)
 paginate:    10 # pagination basted on number of posts
 exclude:     ["Gemfile", "Gemfile.lock", "README.md", 'sass', 'watch.sh', 'style.scss', '.gitignore', 'ruby-version', 'deploy.sh', 'nginx.conf', 'Procfile'] # files to exclude
 highlighter: pygments

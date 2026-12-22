@@ -70,7 +70,7 @@ main.container, main.content > .container{
 // --------------------------------------------------
 
 .content{
-    background: url('/img/background.png');
+    background: url('../img/background.png');
 
     & > .container{
        min-height: 58em;
@@ -89,7 +89,7 @@ main.container, main.content > .container{
 
 .top-strip{
     background-color: $black;
-    //background-image: url('/img/header.png');
+    //background-image: url('../img/header.png');
     //background-repeat: no-repeat;
     height: 1em;
 }

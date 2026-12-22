@@ -823,9 +823,9 @@
         replay_name_attribute: 'data-replay-name',
         replay_picture_attribute: 'data-replay-picture',
         replay_active_attribute: 'data-replay-display',
-        levels_path: '/data/Levels',
+        levels_path: '/blog/data/Levels',
         scores_path: '/level_user_links',
-        replays_path: '/data/Replays'
+        replays_path: '/blog/data/Replays'
       };
       return $.extend(defaults, options);
     };
@@ -2877,7 +2877,7 @@
         item = _ref[_i];
         items.push({
           id: item,
-          src: "/data/Textures/Textures/" + (item.toLowerCase())
+          src: "/blog/data/Textures/Textures/" + (item.toLowerCase())
         });
       }
       _ref1 = this.anims;
@@ -2885,7 +2885,7 @@
         item = _ref1[_j];
         items.push({
           id: item,
-          src: "/data/Textures/Anims/" + (item.toLowerCase())
+          src: "/blog/data/Textures/Anims/" + (item.toLowerCase())
         });
       }
       _ref2 = this.effects;
@@ -2893,7 +2893,7 @@
         item = _ref2[_k];
         items.push({
           id: item,
-          src: "/data/Textures/Effects/" + (item.toLowerCase())
+          src: "/blog/data/Textures/Effects/" + (item.toLowerCase())
         });
       }
       _ref3 = this.moto;
@@ -2901,7 +2901,7 @@
         item = _ref3[_l];
         items.push({
           id: item,
-          src: "/data/Textures/Riders/" + (item.toLowerCase()) + ".png"
+          src: "/blog/data/Textures/Riders/" + (item.toLowerCase()) + ".png"
         });
       }
       items = this.remove_duplicate_textures(items);
@@ -3105,7 +3105,7 @@
       this.textures = [];
       $.ajax({
         type: "GET",
-        url: "/data/Themes/" + file_name,
+        url: "/blog/data/Themes/" + file_name,
         dataType: "xml",
         success: this.load_theme,
         async: false,

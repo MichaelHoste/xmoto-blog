@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 gem 'sass'
 gem 'jekyll', '3.4.5'
-gem 'nokogiri'
+gem 'nokogiri', '1.15.7' # (the last one with a ready-made version for Ruby 2.7)
 gem 'foreman'
 gem 'redcarpet'
 gem 'pygments.rb'

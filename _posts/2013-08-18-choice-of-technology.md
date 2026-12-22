@@ -11,7 +11,7 @@ When you have created binary files for each of those plateforms, the work is not
 
 This is a nightmare to maintain and hours of configuration and headache for each release ! This is why there is still no MacOS version of XMoto 0.5.10 more than one year after it was released ("Waiting that somebody makes it").
 
-![Versions of XMoto](/img/xmoto-versions.png)
+![Versions of XMoto]({{ site.baseurl }}/img/xmoto-versions.png)
 
 (I tried to make it for the community, but I was only able to compile and use it on my computer, but not to package it. It was quite difficult, and I needed to use XCode that I don't know at all...)
 
@@ -21,7 +21,7 @@ With the web implementation, most of these issues magically disappeared !
 
 Once the game is created and published online, it should work on every platforms without any special compilation. The problem lies elsewhere in web development : the gamers will be using different browsers to access the game (Chrome, Internet Explorer, Safari, etc.) and we need to make the game work with all of these browsers.
 
-![Versions of XMoto](/img/browsers.png)
+![Versions of XMoto]({{ site.baseurl }}/img/browsers.png)
 
 The good news is that the recent versions of browsers seems to technically converge and, usually, when it works on a browser, it works on the others (sometimes there are some small differences but they are quite easy to fix).
 
@@ -44,7 +44,7 @@ Ever wondered why Chrome is like an OS but with web applications ? Now you can m
 
 If I wrote this blog 10 years ago, the goal of this chapter would be to introduce you to Macromedia Flash ([Adobe Flash](http://www.adobe.com/products/flash.html) since 2005). Flash was a great tool for web animations but it is now slowly replaced by [HTML5](http://www.w3schools.com/html/html5_intro.asp) new features like Canvas, that support 2D and even 3D with OpenGL. These new features are directly integrated in recent browsers and don't need any plugins to work.
 
-![HTML5](/img/html5.png)
+![HTML5]({{ site.baseurl }}/img/html5.png)
 
 So, I will use HTML5 to create the web version of XMoto. But what does that imply exactly ? It implies that I will be using HTML, CSS and JavaScript, like every other website.
 
@@ -55,7 +55,7 @@ My complete stack will be :
 * CoffeeScript
 * Box2D
 
-CoffeeScript is a high-level language that compiles to JavaScript, it's the [subject of my next article](/2013/08/19/why-i-love-coffeescript.html).
+CoffeeScript is a high-level language that compiles to JavaScript, it's the [subject of my next article]({{ site.baseurl }}/2013/08/19/why-i-love-coffeescript.html).
 
 [Box2D](http://box2d.org/) is a physics engine library that was ported to JavaScript and that is very popular. This library was [used for the Angry Birds games](http://www.geek.com/games/box2d-creator-asks-rovio-for-angry-birds-credit-at-gdc-1321779/).
 

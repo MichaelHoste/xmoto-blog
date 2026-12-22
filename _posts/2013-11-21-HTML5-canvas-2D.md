@@ -7,9 +7,9 @@ title: 6. HTML5 - Canvas 2D
 
 The last articles were about loading files in memory:
 
- * The useful informations to display one level: blocks and sprite positions, name of textures, starting position of moto, ending position of level, etc. (*cf.* [Level Parsing](/2013/08/20/level-parsing.html))
+ * The useful informations to display one level: blocks and sprite positions, name of textures, starting position of moto, ending position of level, etc. (*cf.* [Level Parsing]({{ site.baseurl }}/2013/08/20/level-parsing.html))
 
- * The assets : images for sprites and textures for blocks (*cf.* [Assets Management](/2013/11/20/assets-management.html))
+ * The assets : images for sprites and textures for blocks (*cf.* [Assets Management]({{ site.baseurl }}/2013/11/20/assets-management.html))
 
 Now, we're ready to display the level in a HTML5 canvas.
 
@@ -31,11 +31,11 @@ We could have used both the specifications but, since XMoto is full-2D, working 
 
 ### First XMoto level
 
-To test the display of the levels, we are going to target one specific level : l1038.lvl ([source](https://github.com/MichaelHoste/xmoto.js/blob/master/data/Levels/l1038.lvl)). This is the level we parsed in [Chapter 4](/2013/08/20/level-parsing.html).
+To test the display of the levels, we are going to target one specific level : l1038.lvl ([source](https://github.com/MichaelHoste/xmoto.js/blob/master/data/Levels/l1038.lvl)). This is the level we parsed in [Chapter 4]({{ site.baseurl }}/2013/08/20/level-parsing.html).
 
 This is the first level that is presented to the user when the original game in launched and it looks like this:
 
-![First level](/img/first_level.jpg)
+![First level]({{ site.baseurl }}/img/first_level.jpg)
 
 As you can see from the image and the source of the level, this is a very simple level ([53 lines in the xml file](https://github.com/MichaelHoste/xmoto.js/blob/master/data/Levels/l1038.lvl)). There are just some general informations, one single block and some classic entities like ```PlayerStart```, ```EndOfLevel``` and ```Sprite```. The perfect level to start drawing.
 
@@ -92,7 +92,7 @@ Explanations:
    * ```ctx.save()```: the current context (translation, scale, etc.) is saved.
    * ```ctx.scale()```: Zoom or dezoom of the texture (from the current context).
    * ```ctx.fillStyle```: Defines how the path will be filled. Can be a colour, a gradient or a pattern.
-   * ```ctx.createPattern()```: Create a pattern (an image that is repeated). ```@assets.get()``` get the image from [our assets manager](/2013/11/20/assets-management.html) using its name (```block.usetexture.id```).
+   * ```ctx.createPattern()```: Create a pattern (an image that is repeated). ```@assets.get()``` get the image from [our assets manager]({{ site.baseurl }}/2013/11/20/assets-management.html) using its name (```block.usetexture.id```).
    * ```ctx.restore()```: The current context is restored.
 
 #### Entities / Sprites
@@ -139,7 +139,7 @@ Explanations:
 
 After the sky is created (another ```createPattern()```) and some global scale adjustments, you finally got this wonderful display.
 
-![First display of our XMoto level](/img/display.jpg)
+![First display of our XMoto level]({{ site.baseurl }}/img/display.jpg)
 
 Just a flat, static screen of a XMoto level, with no moto in it and no interactions.
 

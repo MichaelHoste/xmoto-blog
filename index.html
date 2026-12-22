@@ -52,7 +52,7 @@ title: XMoto.io - JavaScript Port of XMoto using Box2D
         </div>
 
         <div class="button-more">
-          <a href="http://js.xmoto.io/?level=1010">
+          <a href="https://xmoto.io">
             Play Fullscreen With More Levels
           </a>
         </div>
@@ -60,7 +60,7 @@ title: XMoto.io - JavaScript Port of XMoto using Box2D
     		<ul class="entries">
     		{% for post in paginator.posts reversed %}
     		  <li>
-    		    <a href="{{ post.url }}">
+    		    <a href="{{ site.baseurl }}{{ post.url }}">
                       <span style="display:none">{{ post.date | date: "%d %B %Y" }}</span>
     		        <h3>{{ post.title }}</h3>
                 <!--
@@ -76,9 +76,9 @@ title: XMoto.io - JavaScript Port of XMoto using Box2D
         {% if paginator.previous_page %}
         <p class="prev">
           {% if paginator.previous_page == 1 %}
-          <a href="/">Previous</a>
+          <a href="{{ site.baseurl }}/">Previous</a>
           {% else %}
-          <a href="/page{{paginator.previous_page}}"> Previous</a>
+          <a href="{{ site.baseurl }}/page{{paginator.previous_page}}"> Previous</a>
           {% endif %}
         </p>
         {% else %}
@@ -92,7 +92,7 @@ title: XMoto.io - JavaScript Port of XMoto using Box2D
             {% if paginator.page == 1 %}
 <!--             <span class="current-page">1</span> -->
             {% else %}
-            <a href="/">1</a>
+            <a href="{{ site.baseurl }}/">1</a>
             {% endif %}
           </li>
 
@@ -101,7 +101,7 @@ title: XMoto.io - JavaScript Port of XMoto using Box2D
             {% if count == paginator.page %}
             <span class="current-page">{{count}}</span>
             {% else %}
-            <a href="/page{{count}}">{{count}}</a>
+            <a href="{{ site.baseurl }}/page{{count}}">{{count}}</a>
             {% endif %}
           </li>
           {% endfor %}
@@ -109,7 +109,7 @@ title: XMoto.io - JavaScript Port of XMoto using Box2D
 
         {% if paginator.next_page %}
         <p class="next">
-          <a href="/page{{paginator.next_page}}">Next</a>
+          <a href="{{ site.baseurl }}/page{{paginator.next_page}}">Next</a>
         </p>
         {% else %}
 <!--         <p class="next disabled">
@@ -134,7 +134,7 @@ title: XMoto.io - JavaScript Port of XMoto using Box2D
 
         <p>
           <a href="//covid.xmoto.io">
-            <img src="/img/xmoto-covid.png" alt="COVID-XMoto"/>
+            <img src="{{ site.baseurl }}/img/xmoto-covid.png" alt="COVID-XMoto"/>
           </a>
         </p>
 

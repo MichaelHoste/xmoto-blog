@@ -32,7 +32,7 @@ pre code.language-text {
 }
 
 body.game {
-  background: url('/img/background.png');
+  background: url('../img/background.png');
 }
 
 body.game .github-banner {
@@ -116,3 +116,9 @@ body.game .hint {
   margin-right:100px;
 }
 
+.fork-me {
+  position: absolute;
+  top: 32px;
+  right: 20px;
+  font-size: 14px;
+}

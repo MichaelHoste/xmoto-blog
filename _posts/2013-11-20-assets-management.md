@@ -11,7 +11,7 @@ Those files are called "assets" and before a user can play with a game, the asse
 
 But in order to reduce the loading time and keeping the memory low, it's advised to load only the minimum set of files required by the current level. Usually the loading is hidden behind a loading screen when the player start a level, and after that, the game go smooth.
 
-[![Loading Screen](/img/loading_screen.jpg)](http://www.popcap.com/plants-vs-zombies)
+[![Loading Screen]({{ site.baseurl }}/img/loading_screen.jpg)](http://www.popcap.com/plants-vs-zombies)
 
 There are some exceptions in sandbox games where the world is huge like GTA. In these games, assets are loaded in real-time depending on the objects around you (assets streaming).
 
@@ -69,9 +69,9 @@ But how exactly works the assets loading ?
 
 We choose to use [PreloadJS](http://www.createjs.com/#!/PreloadJS) that is part of the [CreateJS](http://www.createjs.com) framework. PreloadJS purpose is to create [AJAX](http://en.wikipedia.org/wiki/Ajax_(programming)) calls to get some files and store them into the memory. When those files are loaded, a callback is executed (a callback is a function like the ```->``` symbol of CoffeeScript) and the rest of the game can be executed.
 
-[![CreateJS](/img/createjs.jpg)](http://www.createjs.com)
+[![CreateJS]({{ site.baseurl }}/img/createjs.jpg)](http://www.createjs.com)
 
-[![PreloadJS](/img/preloadjs.png)](http://www.createjs.com/#!/PreloadJS)
+[![PreloadJS]({{ site.baseurl }}/img/preloadjs.png)](http://www.createjs.com/#!/PreloadJS)
 
 Just like ```level.assets.load()``` that, when all the assets are loaded, calls the function passed as argument (```-> input();physics();display();```).
 
@@ -132,7 +132,7 @@ Some tips to understand this code :
 
 ### Tell the asset manager to load an asset
 
-When the game in started, one [level is parsed](/2013/08/20/level-parsing.html) and, during this process, a certain number of texture names are collected. Textures of moto, blocks, edges, sprites etc. At this moment, the asset manager is called and the name of the texture is appended to the ```@texture``` array like this :
+When the game in started, one [level is parsed]({{ site.baseurl }}/2013/08/20/level-parsing.html) and, during this process, a certain number of texture names are collected. Textures of moto, blocks, edges, sprites etc. At this moment, the asset manager is called and the name of the texture is appended to the ```@texture``` array like this :
 
 ```coffeescript
 for block in blocks

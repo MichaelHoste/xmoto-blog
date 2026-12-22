@@ -3,11 +3,11 @@ layout: post_page
 title: 3. Why I love CoffeeScript
 ---
 
-Like I said in my [previous post](/2013/08/18/choice-of-technology.html), I will use [CoffeeScript](http://coffeescript.org/) instead of JavaScript to develop XMoto for the web. This choice may not be obvious for all of you, but I'd say it's a very good foundation for any web application.
+Like I said in my [previous post]({{ site.baseurl }}/2013/08/18/choice-of-technology.html), I will use [CoffeeScript](http://coffeescript.org/) instead of JavaScript to develop XMoto for the web. This choice may not be obvious for all of you, but I'd say it's a very good foundation for any web application.
 
 But what exactly is CoffeeScript ?
 
-[![CoffeeScript](/img/coffeescript.png)](http://coffeescript.org/)
+[![CoffeeScript]({{ site.baseurl }}/img/coffeescript.png)](http://coffeescript.org/)
 
 ### "It's just JavaScript"
 

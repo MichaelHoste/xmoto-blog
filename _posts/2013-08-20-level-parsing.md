@@ -64,7 +64,7 @@ To make it works, the first thing to do is to look into the bowels of a level, p
 </level>
 {% endhighlight %}
 
-[![XMoto level 1038](/img/l1038.jpg)](http://xmoto.tuxfamily.org/pages/thumbnail.php?id_level=1038)
+[![XMoto level 1038]({{ site.baseurl }}/img/l1038.jpg)](http://xmoto.tuxfamily.org/pages/thumbnail.php?id_level=1038)
 
 Good news: each level is made of [XML](http://en.wikipedia.org/wiki/XML). XML is a markup language easy to read (human) and to parse (computer). There are a lot of libraries for this in every language. Because the web himself is made of XML files (HTML and XHTML especially is kind of a XML file), we can use [jQuery](http://jquery.com), the most popular JavaScript library for this specific task.
 
@@ -169,7 +169,7 @@ The purpose of this method is to create an internal structure (hash) with genera
 
 The same parsing structure is repeated for general informations, entities, etc. And after that, every useful part of information about a level is stored in memory.
 
-Next step would be [to display that information on the screen](/2013/11/21/HTML5-canvas-2D.html), but first, we need to create our own [Assets Manager](/2013/11/20/assets-management.html)
+Next step would be [to display that information on the screen]({{ site.baseurl }}/2013/11/21/HTML5-canvas-2D.html), but first, we need to create our own [Assets Manager]({{ site.baseurl }}/2013/11/20/assets-management.html)
 
 ### More informations
 
